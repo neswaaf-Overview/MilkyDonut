@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FFF8F0"
+    android:background="#FFF8F3"
     android:fillViewport="true">
 
     <LinearLayout
@@ -11,103 +11,169 @@
         android:layout_height="match_parent"
         android:orientation="vertical"
         android:gravity="center"
-        android:padding="24dp">
+        android:padding="25dp">
 
+        <!-- LOGO -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="🍩"
-            android:textSize="75sp" />
+            android:textSize="85sp" />
+
+        <!-- TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MilkyDonut"
+            android:textColor="#85465D"
+            android:textSize="34sp"
+            android:textStyle="bold" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Milky Donut"
-            android:textSize="32sp"
-            android:textStyle="bold"
-            android:textColor="#72243E" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Welcome to our sweet bakery!"
+            android:text="Sweet moments start here! ♡"
+            android:textColor="#B47C8E"
             android:textSize="14sp"
-            android:textColor="#993556"
-            android:layout_marginTop="6dp" />
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="28dp" />
 
+        <!-- LOGIN CARD -->
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="35dp"
-            app:cardCornerRadius="24dp"
             app:cardBackgroundColor="#FFFFFF"
-            app:cardElevation="4dp">
+            app:cardCornerRadius="28dp"
+            app:cardElevation="4dp"
+            app:strokeColor="#F6DCE5"
+            app:strokeWidth="1dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="22dp">
+                android:padding="23dp">
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Login"
-                    android:textSize="25sp"
+                    android:text="Welcome Back! 💗"
+                    android:textColor="#85465D"
+                    android:textSize="23sp"
                     android:textStyle="bold"
-                    android:textColor="#72243E" />
+                    android:gravity="center" />
 
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Masuk dan buat donat impianmu!"
+                    android:textColor="#A98A91"
+                    android:textSize="13sp"
+                    android:gravity="center"
+                    android:layout_marginTop="7dp"
+                    android:layout_marginBottom="25dp" />
+
+                <!-- EMAIL -->
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Masuk dan mulai menghias donatmu!"
-                    android:textSize="13sp"
-                    android:textColor="#888888"
-                    android:layout_marginTop="5dp" />
+                    android:text="Email"
+                    android:textColor="#754653"
+                    android:textStyle="bold"
+                    android:textSize="14sp" />
 
-                <EditText
-                    android:id="@+id/etEmail"
+                <com.google.android.material.textfield.TextInputLayout
                     android:layout_width="match_parent"
-                    android:layout_height="55dp"
-                    android:layout_marginTop="25dp"
-                    android:hint="Email"
-                    android:inputType="textEmailAddress"
-                    android:padding="12dp"
-                    android:backgroundTint="#F4C0D1" />
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    app:boxBackgroundMode="outline"
+                    app:boxBackgroundColor="#FFF9FB"
+                    app:boxCornerRadiusTopStart="15dp"
+                    app:boxCornerRadiusTopEnd="15dp"
+                    app:boxCornerRadiusBottomStart="15dp"
+                    app:boxCornerRadiusBottomEnd="15dp"
+                    app:boxStrokeColor="#E8AFC2"
+                    app:hintEnabled="false"
+                    app:startIconDrawable="@android:drawable/ic_dialog_email"
+                    app:startIconTint="#C27C94">
 
-                <EditText
-                    android:id="@+id/etPassword"
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="55dp"
+                        android:hint="Masukkan email"
+                        android:inputType="textEmailAddress"
+                        android:textColor="#754653"
+                        android:textColorHint="#C6A9B0"
+                        android:textSize="14sp"
+                        android:padding="12dp" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- PASSWORD -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Password"
+                    android:textColor="#754653"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:layout_marginTop="18dp" />
+
+                <com.google.android.material.textfield.TextInputLayout
                     android:layout_width="match_parent"
-                    android:layout_height="55dp"
-                    android:layout_marginTop="12dp"
-                    android:hint="Password"
-                    android:inputType="textPassword"
-                    android:padding="12dp"
-                    android:backgroundTint="#F4C0D1" />
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    app:boxBackgroundMode="outline"
+                    app:boxBackgroundColor="#FFF9FB"
+                    app:boxCornerRadiusTopStart="15dp"
+                    app:boxCornerRadiusTopEnd="15dp"
+                    app:boxCornerRadiusBottomStart="15dp"
+                    app:boxCornerRadiusBottomEnd="15dp"
+                    app:boxStrokeColor="#E8AFC2"
+                    app:hintEnabled="false"
+                    app:startIconDrawable="@android:drawable/ic_lock_lock"
+                    app:startIconTint="#C27C94"
+                    app:endIconMode="password_toggle">
 
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="55dp"
+                        android:hint="Masukkan password"
+                        android:inputType="textPassword"
+                        android:textColor="#754653"
+                        android:textColorHint="#C6A9B0"
+                        android:textSize="14sp"
+                        android:padding="12dp" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- LOGIN BUTTON -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnLogin"
                     android:layout_width="match_parent"
                     android:layout_height="58dp"
-                    android:layout_marginTop="25dp"
-                    android:text="LOGIN"
-                    android:textSize="17sp"
-                    android:textStyle="bold"
+                    android:layout_marginTop="28dp"
+                    android:text="LOGIN  🍩"
                     android:textColor="#FFFFFF"
-                    android:backgroundTint="#C75B85"
-                    app:cornerRadius="18dp" />
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:gravity="center"
-                    android:text="Made with love 💗 Milky Donut"
-                    android:textSize="12sp"
-                    android:textColor="#B0788D"
-                    android:layout_marginTop="22dp" />
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="#D77C9E"
+                    app:cornerRadius="18dp"
+                    app:elevation="3dp" />
 
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
+
+        <!-- FOOTER -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Made with ♡ and sprinkles"
+            android:textColor="#B58D91"
+            android:textSize="12sp"
+            android:layout_marginTop="25dp" />
 
     </LinearLayout>
 </ScrollView>

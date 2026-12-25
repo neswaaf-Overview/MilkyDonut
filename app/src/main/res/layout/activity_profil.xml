@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8F3"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Profile ♡"
+            android:textColor="#85465D"
+            android:textSize="27sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="22dp"
+            android:layout_marginTop="20dp"
+            android:background="#F8DCE8">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👩🏻‍🍳"
+                android:textSize="65sp" />
+
+            <TextView
+                android:id="@+id/tvNamaProfil"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MilkyDonut User"
+                android:textColor="#754653"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sweet donut creator 🍩"
+                android:textColor="#A65D79"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Informasi Profil"
+            android:textColor="#603B32"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
+
+        <EditText
+            android:id="@+id/etNamaProfil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Masukkan nama lengkap"
+            android:inputType="textPersonName"
+            android:singleLine="true"
+            android:padding="14dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#D982A3" />
+
+        <EditText
+            android:id="@+id/etEmailProfil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Masukkan email"
+            android:inputType="textEmailAddress"
+            android:singleLine="true"
+            android:padding="14dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#D982A3" />
+
+        <EditText
+            android:id="@+id/etTahunLahir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tahun lahir (contoh: 2005)"
+            android:inputType="number"
+            android:maxLength="4"
+            android:singleLine="true"
+            android:padding="14dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#D982A3" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hasil Perhitungan"
+            android:textColor="#603B32"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Umur"
+                android:textColor="#A65D79"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvUmurProfil"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:textColor="#754653"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#F4E5E9"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kategori Usia"
+                android:textColor="#A65D79"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvKategoriProfil"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:textColor="#754653"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSimpanProfil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan Profil"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D4537E"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnHapusProfil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hapus Data Tersimpan"
+            android:textColor="#85465D"
+            android:backgroundTint="#F8DCE8"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tentang Aplikasi"
+            android:textColor="#603B32"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MilkyDonut adalah aplikasi kreatif untuk belajar mengenal rasa, menghias, dan membuat kreasi donat sendiri. Yuk, ciptakan donat favoritmu! 🍩💕"
+            android:textColor="#765F59"
+            android:textSize="14sp"
+            android:lineSpacingExtra="5dp"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Version 1.0.0 ♡"
+            android:textColor="#B47C8E"
+            android:textSize="12sp"
+            android:layout_gravity="center"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+</ScrollView>

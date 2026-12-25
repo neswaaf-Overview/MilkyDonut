@@ -2,6 +2,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -17,23 +22,35 @@
             android:name=".LoginActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
-
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-
         </activity>
 
+        <!-- Halaman Beranda -->
+        <activity android:name=".HomeActivity" android:exported="false" />
+
+        <!-- Halaman Koleksi Donat -->
+        <activity android:name=".KoleksiActivity" android:exported="false" />
+
         <!-- Halaman Utama -->
-        <activity
-            android:name=".MainActivity"
-            android:exported="false" />
+        <activity android:name=".MainActivity" android:exported="false" />
 
         <!-- Halaman Menghias Donat -->
-        <activity
-            android:name=".RakitActivity"
-            android:exported="false" />
+        <activity android:name=".RakitActivity" android:exported="false" />
+
+        <!-- Halaman Resep -->
+        <activity android:name=".ResepActivity" android:exported="false" />
+
+        <!-- Halaman Profil -->
+        <activity android:name=".ProfileActivity" android:exported="false" />
+
+        <!-- Halaman API -->
+        <activity android:name=".ApiActivity" android:exported="false" />
+
+        <!-- Halaman Gabungan P12 -->
+        <activity android:name=".P12Activity" android:exported="false" />
 
     </application>
 

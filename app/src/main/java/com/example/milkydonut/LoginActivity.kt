@@ -1,4 +1,3 @@
-
 package com.example.milkydonut
 
 import android.content.Intent
@@ -40,9 +39,11 @@ class LoginActivity : AppCompatActivity() {
                     Toast.LENGTH_SHORT
                 ).show()
 
-                val intent = Intent(this, MainActivity::class.java)
+
+                val intent = Intent(this, HomeActivity::class.java)
                 startActivity(intent)
                 finish()
+
 
             } else {
 

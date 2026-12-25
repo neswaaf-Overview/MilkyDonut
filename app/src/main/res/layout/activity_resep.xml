@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8F3"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🧁 Resep Donat"
+            android:textColor="#85465D"
+            android:textSize="26sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yuk, belajar membuat donat sendiri!"
+            android:textColor="#B47C8E"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"/>
+
+        <!-- RESEP 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:layout_marginTop="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🍫 Donat Cokelat"
+                android:textColor="#754653"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bahan-bahan:"
+                android:textColor="#85465D"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• 250 gram tepung terigu\n• 1 sendok teh ragi instan\n• 2 sendok makan gula\n• 1 butir telur\n• 120 ml susu cair\n• 2 sendok makan margarin"
+                android:textColor="#765F59"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cara membuat:"
+                android:textColor="#85465D"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Campurkan tepung, ragi, dan gula.\n2. Masukkan telur dan susu, lalu aduk.\n3. Tambahkan margarin dan uleni hingga kalis.\n4. Diamkan adonan hingga mengembang.\n5. Bentuk donat, lalu goreng hingga matang.\n6. Beri topping cokelat sesuai selera."
+                android:textColor="#765F59"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- RESEP 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F9E3ED"
+            android:padding="18dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🍓 Donat Stroberi"
+                android:textColor="#85465D"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bahan topping:"
+                android:textColor="#85465D"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Donat polos yang sudah matang\n• Cokelat putih secukupnya\n• Pewarna makanan merah muda\n• Sprinkle warna-warni"
+                android:textColor="#765F59"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cara membuat:"
+                android:textColor="#85465D"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Lelehkan cokelat putih.\n2. Tambahkan sedikit pewarna merah muda.\n3. Celupkan bagian atas donat.\n4. Tambahkan sprinkle.\n5. Tunggu hingga topping mengeras."
+                android:textColor="#765F59"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- RESEP 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🍵 Donat Matcha"
+                android:textColor="#54734E"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bahan topping:"
+                android:textColor="#54734E"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Donat polos yang sudah matang\n• 100 gram cokelat putih\n• 1 sendok teh bubuk matcha"
+                android:textColor="#765F59"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cara membuat:"
+                android:textColor="#54734E"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Lelehkan cokelat putih.\n2. Campurkan bubuk matcha.\n3. Aduk hingga merata.\n4. Celupkan donat ke dalam topping.\n5. Diamkan hingga mengeras."
+                android:textColor="#765F59"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
