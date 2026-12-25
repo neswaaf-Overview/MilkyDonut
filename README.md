@@ -54,15 +54,11 @@ Berikut merupakan dokumentasi tampilan aplikasi MilkyDonut:
 
 | Daftar Pengguna API | Fitur Aplikasi |
 |---|---|
-| <img width="738" height="1600" alt="Daftar Pengguna API" src="https://github.com/user-attachments/assets/c11fce79-29f1-400f-b2db-0d560e9527b1" />
- | <img width="738" height="1600" alt="Fitur Aplikasi" src="https://github.com/user-attachments/assets/75bfc7ad-0561-4468-913f-17c5ce681b97" />
- |
+| <img width="738" height="1600" alt="Daftar Pengguna API" src="https://github.com/user-attachments/assets/c11fce79-29f1-400f-b2db-0d560e9527b1" /> | <img width="738" height="1600" alt="Fitur Aplikasi" src="https://github.com/user-attachments/assets/75bfc7ad-0561-4468-913f-17c5ce681b97" /> |
 
 | Notifikasi | Kamera dan Lokasi |
 |---|---|
-| <img width="738" height="1600" alt="Notifikasi" src="https://github.com/user-attachments/assets/c0a6c07c-3cd5-435b-9675-7d118c00972b" />
- | <img width="738" height="1600" alt="Kamera dan Lokasi" src="https://github.com/user-attachments/assets/8bbb5e82-8379-4bda-a1ca-cfd48e150b19" />
- |
+| <img width="738" height="1600" alt="Notifikasi" src="https://github.com/user-attachments/assets/c0a6c07c-3cd5-435b-9675-7d118c00972b" /> | <img width="738" height="1600" alt="Kamera dan Lokasi" src="https://github.com/user-attachments/assets/8bbb5e82-8379-4bda-a1ca-cfd48e150b19" /> |
 
 
 ## 🚀 Cara Menjalankan Aplikasi
