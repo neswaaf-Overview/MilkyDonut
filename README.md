@@ -50,15 +50,19 @@ Berikut merupakan dokumentasi tampilan aplikasi MilkyDonut:
 
 | Form Profil | Hasil Profil |
 |---|---|
-|  (<img width="738" height="1600" alt="Form Profil" src="https://github.com/user-attachments/assets/8850fb14-b98b-44ac-873f-da4241e2455b" />) |  (<img width="738" height="1600" alt="Profil" src="https://github.com/user-attachments/assets/ac7d8978-e96f-47cd-a325-0a652d00f2d9" />) |
+|  <img width="738" height="1600" alt="Form Profil" src="https://github.com/user-attachments/assets/8850fb14-b98b-44ac-873f-da4241e2455b" /> |  <img width="738" height="1600" alt="Profil" src="https://github.com/user-attachments/assets/ac7d8978-e96f-47cd-a325-0a652d00f2d9" /> |
 
 | Daftar Pengguna API | Fitur Aplikasi |
 |---|---|
-| ![Daftar Pengguna API ](screenshots/rakit_donat.png) | ![ Fitur Aplikasi](screenshots/koleksi.png) |
+| <img width="738" height="1600" alt="Daftar Pengguna API" src="https://github.com/user-attachments/assets/c11fce79-29f1-400f-b2db-0d560e9527b1" />
+ | <img width="738" height="1600" alt="Fitur Aplikasi" src="https://github.com/user-attachments/assets/75bfc7ad-0561-4468-913f-17c5ce681b97" />
+ |
 
 | Notifikasi | Kamera dan Lokasi |
 |---|---|
-| ![Notifikasi ](screenshots/resep.png) | ![Kamera dan Lokasi](screenshots/tantangan.png) |
+| <img width="738" height="1600" alt="Notifikasi" src="https://github.com/user-attachments/assets/c0a6c07c-3cd5-435b-9675-7d118c00972b" />
+ | <img width="738" height="1600" alt="Kamera dan Lokasi" src="https://github.com/user-attachments/assets/8bbb5e82-8379-4bda-a1ca-cfd48e150b19" />
+ |
 
 
 ## 🚀 Cara Menjalankan Aplikasi
