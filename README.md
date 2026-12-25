@@ -50,7 +50,7 @@ Berikut merupakan dokumentasi tampilan aplikasi MilkyDonut:
 
 | Form Profil | Hasil Profil |
 |---|---|
-| ![Form Profil ] (<img width="738" height="1600" alt="Form Profil" src="https://github.com/user-attachments/assets/8850fb14-b98b-44ac-873f-da4241e2455b" />) | ![ Fitur Aplikasi] (<img width="738" height="1600" alt="Profil" src="https://github.com/user-attachments/assets/ac7d8978-e96f-47cd-a325-0a652d00f2d9" />) |
+|  (<img width="738" height="1600" alt="Form Profil" src="https://github.com/user-attachments/assets/8850fb14-b98b-44ac-873f-da4241e2455b" />) |  (<img width="738" height="1600" alt="Profil" src="https://github.com/user-attachments/assets/ac7d8978-e96f-47cd-a325-0a652d00f2d9" />) |
 
 | Daftar Pengguna API | Fitur Aplikasi |
 |---|---|
