@@ -102,4 +102,4 @@ Pengujian dilakukan untuk memastikan seluruh fitur aplikasi dapat berjalan sesua
 ---
 
 **Proyek Kartu Profil — Pertemuan 9–12**  
-*MilkyDonut – Create Your Own Donut! 🍩*
+*MilkyDonut🍩 – Pemrograman mobile🍩*
