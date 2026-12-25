@@ -1,87 +1,105 @@
-# 🍩 Milky Donut - Aplikasi Menghias Donat Imut
+# 📱 Proyek Kartu Profil — Pertemuan 9–12
 
-Aplikasi **Milky Donut** berbasis Android untuk menghias donat sesuka hati: pilih rasa glasir, tambahkan topping, lihat donatnya berubah langsung, dan harga dihitung otomatis. Setiap donat yang jadi akan menambah skor. Dikembangkan menggunakan Kotlin dan XML (Material Components) di Android Studio.
+## 📌 Deskripsi Proyek
 
-## 📱 Fitur & Layar Aplikasi
+Proyek Kartu Profil merupakan proyek pengembangan aplikasi Android yang dibuat sebagai bagian dari pembelajaran mata kuliah Pemrograman Mobile pada Pertemuan 9 sampai 12.
 
-1. **Layar Utama (MainActivity)**: Menampilkan judul aplikasi, papan **Skor** dan **Donat jadi**, serta 6 kartu rasa donat berwajah imut (Stroberi, Tiramisu, Cokelat, Matcha, Taro, Blueberry). Ketuk kartu untuk mulai menghias, atau tekan tombol **Acak rasa** untuk memilih rasa secara acak.
-2. **Layar Menghias Donat (RakitActivity)**: Berisi pratinjau donat berukuran besar, pilihan rasa berbentuk lingkaran, dan 12 pilihan topping dengan ikon emoji (Meses, Choco chips, Keju parut, Crumble, Oreo, Almond, Kelapa parut, Marshmallow, Karamel, Wafer, Selai stroberi, Boba mini). Donat ikut berubah dan "bergoyang" setiap kali rasa atau topping dipilih.
-3. **Harga & Pesanan**: Total harga otomatis berubah di bagian bawah layar. Tombol **Tambah ke pesanan** menambah skor dan jumlah donat jadi, lalu kembali ke layar utama.
+Aplikasi yang dikembangkan dalam proyek ini bernama **MilkyDonut**, yaitu aplikasi bertema kreasi donat yang menyediakan berbagai fitur untuk mengenal, merakit, dan mempelajari berbagai kreasi donat.
 
-## 💰 Aturan Harga dan Skor
+Aplikasi ini dikembangkan menggunakan Android Studio dengan bahasa pemrograman Kotlin dan XML Layout. Selain fitur utama, aplikasi ini juga dilengkapi dengan penyimpanan data profil, integrasi REST API, serta eksplorasi fitur perangkat Android.
 
-| Hal | Nilai |
+## ✨ Fitur Aplikasi
+
+1. **Login** – Digunakan untuk masuk ke dalam aplikasi.
+2. **Beranda** – Menampilkan menu utama dan akses ke berbagai fitur aplikasi.
+3. **Rakit Donat** – Memungkinkan pengguna membuat kreasi donat dengan memilih berbagai rasa dan topping.
+4. **Koleksi Donat** – Menampilkan berbagai koleksi kreasi donat.
+5. **Resep Donat** – Menyediakan informasi mengenai resep donat.
+6. **Tantangan Donat** – Menyediakan fitur tantangan seputar donat.
+7. **Profil Pengguna** – Menampilkan, mengisi, dan menyimpan informasi profil menggunakan SharedPreferences.
+8. **REST API** – Mengambil dan menampilkan data pengguna dari layanan JSONPlaceholder.
+9. **Eksplorasi Fitur Perangkat (P12)** – Menggabungkan fitur notifikasi, kamera, dan lokasi dalam satu halaman.
+
+## 🛠️ Teknologi yang Digunakan
+
+- Android Studio
+- Kotlin
+- XML Layout
+- Gradle
+- SharedPreferences
+- Retrofit
+- Gson
+- REST API
+- Android Notification
+- Camera
+- LocationManager
+
+## 🌐 REST API
+
+Aplikasi MilkyDonut menggunakan REST API dari JSONPlaceholder untuk mengambil data pengguna.
+
+**Endpoint API:**
+
+`https://jsonplaceholder.typicode.com/users`
+
+Data pengguna yang diperoleh melalui API kemudian ditampilkan pada halaman REST API di dalam aplikasi.
+
+## 📸 Dokumentasi Screenshots
+
+Berikut merupakan dokumentasi tampilan aplikasi MilkyDonut:
+
+| Form Profil | Hasil Profil |
 |---|---|
-| Harga dasar donat | Rp 8.000 |
-| Harga tiap topping | Rp 1.500 |
-| Contoh: donat + 5 topping | Rp 15.500 |
-| Skor per donat jadi | +10 poin |
-| Bonus skor per topping | +5 poin |
+| ![Form Profil]( ) | ![Hasil Profil](screenshots/beranda.png) |
 
-## 🛠️ Komponen UI yang Digunakan
-
-- **ViewGroup**: ScrollView, LinearLayout, GridLayout, FrameLayout, HorizontalScrollView
-- **View Widgets**: TextView, Button
-- **Material Components**: MaterialCardView, MaterialButton
-- **Custom View**: `DonutView` menggambar donat langsung dengan Canvas, Paint, dan Path (lubang donat memakai fill type EVEN_ODD), lengkap dengan wajah imut dan topping yang posisinya acak tetapi konsisten
-- **Navigasi**: Activity dan Intent (mengirim rasa terpilih lewat `putExtra`)
-- **Data**: data class `Rasa`, daftar rasa dan topping, serta object `Skor` (disimpan di memori)
-- **Animasi**: efek goyang pada donat dengan ViewPropertyAnimator
-- **Resource Management**: strings.xml, layout XML, dan tampilan mode terang dipaksa aktif
-
-## 🗂️ Struktur File Utama
-
-| File | Fungsi |
+| Daftar Pengguna API | Fitur Aplikasi |
 |---|---|
-| `MainActivity.kt` | Layar utama: kartu rasa, tombol acak, skor |
-| `RakitActivity.kt` | Layar menghias donat: rasa, topping, harga, pesanan |
-| `DonutView.kt` | Custom view penggambar donat, wajah, dan topping |
-| `Data.kt` | Data rasa, daftar topping, dan skor |
-| `activity_main.xml` | Tampilan layar utama |
-| `activity_rakit.xml` | Tampilan layar menghias donat |
-| `strings.xml` | Nama aplikasi |
-| `AndroidManifest.xml` | Pendaftaran Activity |
+| ![Daftar Pengguna API ](screenshots/rakit_donat.png) | ![ Fitur Aplikasi](screenshots/koleksi.png) |
+
+| Notifikasi | Kamera dan Lokasi |
+|---|---|
+| ![Notifikasi ](screenshots/resep.png) | ![Kamera dan Lokasi](screenshots/tantangan.png) |
+
 
 ## 🚀 Cara Menjalankan Aplikasi
 
-1. Buka folder project di **Android Studio**, lalu tunggu Gradle sync selesai.
-2. Pilih perangkat di menu atas: emulator, atau HP asli (aktifkan **USB Debugging** lalu sambungkan lewat kabel USB).
-3. Klik tombol ▶ **Run**.
+1. Clone repository GitHub MilkyDonut ke komputer.
+2. Buka Android Studio.
+3. Pilih menu **Open** dan cari folder proyek MilkyDonut.
+4. Tunggu hingga proses Gradle Sync selesai.
+5. Hubungkan perangkat Android atau gunakan emulator.
+6. Klik tombol **Run** untuk menjalankan aplikasi.
 
-Atau lewat terminal di folder project (Windows):
+## 🧪 Pengujian Aplikasi
 
-```
-gradlew.bat installDebug
-```
+Pengujian dilakukan untuk memastikan seluruh fitur aplikasi dapat berjalan sesuai dengan fungsi yang telah dikembangkan.
 
-Setelah muncul tulisan `BUILD SUCCESSFUL`, buka aplikasi **Milky Donut** di HP, atau jalankan:
+- [ ] Mengisi data nama, email, dan informasi profil pengguna.
+- [ ] Menyimpan data profil menggunakan SharedPreferences.
+- [ ] Mengubah data profil dan memastikan perubahan tersimpan.
+- [ ] Memilih berbagai rasa dan topping dalam fitur rakit donat.
+- [ ] Menampilkan berbagai koleksi donat.
+- [ ] Melihat informasi resep donat.
+- [ ] Menjalankan fitur tantangan donat.
+- [ ] Mengambil data pengguna dari REST API JSONPlaceholder.
+- [ ] Menampilkan hasil data pengguna pada halaman REST API.
+- [ ] Mengirim dan menampilkan notifikasi pada perangkat Android.
+- [ ] Mengakses kamera dan menampilkan hasil pengambilan foto.
+- [ ] Mengakses fitur lokasi untuk memperoleh informasi lokasi perangkat.
 
-```
-adb shell am start -n com.example.milkydonut/.MainActivity
-```
+## 📂 Informasi Proyek
 
-## 📸 Tangkapan Layar (Screenshot)
-### 1. Halaman Login
-<img width="738" height="1600" alt="WhatsApp Image 2026-11-13 at 14 25 09" src="https://github.com/user-attachments/assets/841bb1b7-ee4e-4e6f-a0fa-c836f4c24457" />
-
-
-| Layar Utama | Menghias Donat |
+| Keterangan | Informasi |
 |---|---|
-| 
+| Nama Proyek | Proyek Kartu Profil |
+| Pertemuan | 9–12 |
+| Nama Aplikasi | MilkyDonut |
+| Platform | Android |
+| Bahasa Pemrograman | Kotlin |
+| Layout | XML |
+| IDE | Android Studio |
 
-Layar Utama🍩
+---
 
-<img width="738" height="1600" alt="Layar Utama" src="https://github.com/user-attachments/assets/d8d1776f-f48c-4239-aeee-21765620d993" />
-
- | 
-
-Menghias Donat🍩
-
-<img width="497" height="1280" alt="Menghias Donat" src="https://github.com/user-attachments/assets/81c8f8bf-296a-468c-bf0c-3b2a665e0024" />
- |
-
-## 🔮 Rencana Pengembangan
-
-- Misi harian dengan hadiah poin
-- Skor dan donat jadi tersimpan permanen (SharedPreferences)
-- Daftar pesanan dan riwayat donat yang pernah dibuat
+**Proyek Kartu Profil — Pertemuan 9–12**  
+*MilkyDonut – Create Your Own Donut! 🍩*
