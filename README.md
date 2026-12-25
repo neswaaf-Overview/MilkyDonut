@@ -1,3 +1,4 @@
+<img width="738" height="1600" alt="Profil" src="https://github.com/user-attachments/assets/f5620fab-437a-4fd1-8921-d18f320523df" />
 # 📱 Proyek Kartu Profil — Pertemuan 9–12
 
 ## 📌 Deskripsi Proyek
@@ -50,7 +51,7 @@ Berikut merupakan dokumentasi tampilan aplikasi MilkyDonut:
 
 | Form Profil | Hasil Profil |
 |---|---|
-| ![Form Profil]( ) | ![Hasil Profil](screenshots/beranda.png) |
+| ![Form Profil]( <img width="738" height="1600" alt="Profil" src="https://github.com/user-attachments/assets/f5620fab-437a-4fd1-8921-d18f320523df" />) | ![Hasil Profil](screenshots/beranda.png) |
 
 | Daftar Pengguna API | Fitur Aplikasi |
 |---|---|
